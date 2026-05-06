@@ -1,0 +1,29 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# MySQL Workbench autosave / backup
+*.mwb.bak
+*.bak
+
+# Logs
+*.log
+
+# Local environment / credentials
+.env
+.env.local
+*.pem
+*.key
+
+# Build / temp
+tmp/
+temp/
+*.tmp
