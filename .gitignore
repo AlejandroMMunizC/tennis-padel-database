@@ -27,3 +27,6 @@ desktop.ini
 tmp/
 temp/
 *.tmp
+
+# PDF→PNG intermediates from pdftoppm
+diagrams/physical_model-*.png

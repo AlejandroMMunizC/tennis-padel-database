@@ -2,6 +2,8 @@
 
 A relational database designed in MySQL to manage players, facilities, courts, matches, and results for tennis and padel clubs across Spanish provinces. Built as the final project for the Data Engineering module of the UFV Master's in Data Analytics.
 
+![Entity-relationship diagram of the tennis & padel database](diagrams/er_diagram.png)
+
 ## Overview
 
 The system models a sports management platform that tracks:
@@ -37,7 +39,15 @@ The database contains 11 tables:
 | `Resultados` | Per-player match outcomes (win/loss) |
 | `Nivel_jugadores` | Per-sport skill level per player |
 
-The full ER diagram is in [`diagrams/er_diagram.png`](diagrams/er_diagram.png), and the editable MySQL Workbench model is in [`diagrams/data_model.mwb`](diagrams/data_model.mwb).
+### Logical model
+
+The logical ER diagram is shown at the top of this README and saved as [`diagrams/er_diagram.png`](diagrams/er_diagram.png).
+
+### Physical model (MySQL Workbench)
+
+The physical schema, generated from the MySQL Workbench source file ([`diagrams/data_model.mwb`](diagrams/data_model.mwb)):
+
+![Physical data model rendered from MySQL Workbench](diagrams/physical_model.png)
 
 ## Repository structure
 
@@ -48,7 +58,8 @@ The full ER diagram is in [`diagrams/er_diagram.png`](diagrams/er_diagram.png), 
 │   ├── 02_insert_data.sql     # Sample seed data
 │   └── 03_queries.sql         # Analytical queries
 ├── diagrams/
-│   ├── er_diagram.png         # Entity-relationship diagram
+│   ├── er_diagram.png         # Logical ER diagram
+│   ├── physical_model.png     # Physical schema (MySQL Workbench export)
 │   └── data_model.mwb         # MySQL Workbench source
 ├── docs/
 │   ├── final_report.pdf       # Full project report
